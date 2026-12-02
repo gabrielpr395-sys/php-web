@@ -82,13 +82,13 @@
             <?php
             //ENtrada de dados
             $nome = "Scooby";
-            $idade = 67;
+            $idade = 17;
 
             //Verifica se a pessias pode entrar na festa
             if ($idade >= 18) {
                 $acesso = "Entrada Liberada! Diverta-se e aproveite com moderação!";
             } else {
-                $acesso = "Entrada Negada!";
+                $acesso = "Entrada Negada! Seu B-E-T-I-N-H-A!!!";
             }
             ?>
 
@@ -104,7 +104,7 @@
             <?php
             //Dados do jogador
             $nome = "Luca Infãme";
-            $cartoes = -1;
+            $cartoes = 1;
 
             // 3 catões amarelos ou mais = suspenso, ou seja, status do jogador na partida
             if ($cartoes >= 3) {
