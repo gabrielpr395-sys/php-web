@@ -27,7 +27,10 @@
                     ["nome" => "Maria", "idade" => 25],
                     ["nome" => "João", "idade" => 15],
                     ["nome" => "Ana", "idade" => 32],
-                    ["nome" => "Carlos", "idade" => 17]
+                    ["nome" => "Carlos", "idade" => 17],
+                    ["nome" => "José", "idade" => 20],
+                    ["nome" => "Keven", "idade" => 18],
+                    ["nome" => "Catharina", "idade" => 14]
                 ];
             ?>
 
@@ -37,6 +40,33 @@
                     <th>Idade</th>
                     <th>Situação</th>
                 </tr>
+                <?php
+                    // Percorre todas as pessoas no array
+                    for ($i=0; $i < count($pessoas); $i++) {
+                        
+                    // Menores de idade
+                    if ($pessoas[$i]["idade"] < 18) {
+                        $situacao = "Menor de idade";
+                        $cor = "red";
+                    } else {
+                        $situacao = "Maior de idade";
+                        $cor = "green";
+                    }
+                    
+
+                ?>
+                <tr>
+                    <td><?= $pessoas[$i]["nome"] ?></td>
+                    <td><?= $pessoas[$i]["idade"] ?></td>
+                    <td style="color: <?= $cor ?>"><?= $situacao ?></td>
+                </tr>
+
+                
+
+                <?php
+                    }
+                ?>
+                
             </table>
         </div>
     </main>
