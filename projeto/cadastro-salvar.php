@@ -15,6 +15,6 @@
     $conexao->query($sql);
 
     //Redireciona para a tela de cadastro
-    header("Location: index.php");
+    header("Location: listar-colaboradores.php");
     exit;
 ?>

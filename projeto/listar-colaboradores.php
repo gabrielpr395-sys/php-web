@@ -60,7 +60,7 @@
             </div>
 
 
-            <a href="index.php">Retornar a página de Cadastro</a>
+            <a href="index.php" class="btn btn-solid theme-info">Retornar a página de Cadastro</a>
         </main>
 
 
