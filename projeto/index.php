@@ -41,6 +41,9 @@
                             </div>
                         </form>
 
+                        <button class="btn-solid theme-success w-100">
+                                Cadastrar
+                            </button>
                     </div>
                     
 
