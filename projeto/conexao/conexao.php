@@ -13,5 +13,5 @@
         die("Erro na conexão: " . $conexao->connect_error);
     }
 
-    echo "Conexão realizada com sucesso!";
+    //echo "Conexão realizada com sucesso!";
 ?>

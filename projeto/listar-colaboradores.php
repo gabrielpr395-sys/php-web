@@ -1,6 +1,6 @@
 <?php
     //inclui o arquivo de conexão
-    include "conexao.php";
+    include "./conexao/conexao.php";
 
     //Consulta todos ds funcionários
     $sql = "SELECT * FROM colaboradores";
@@ -18,14 +18,12 @@
 </head>
     <title>Listagem de Colaboradores</title>
 </head>
-<body class="bg-inverse">
-
-        <header>
-            
-        </header>
-
+    <body class="bg-light">
         <main class="container">
-            
+            <?php
+                //inclui o arquivo de navegacão
+                include "nav/nav.php";
+            ?>
 
             <div class="col-md-6">
                 <div class="card shadow mt-5">
@@ -39,6 +37,7 @@
                         <th>Nome</th>
                         <th>Email</th>
                         <th>Telefone</th>
+                        <th>Apagar</th>
                     </tr>
 
                     <?php
@@ -51,16 +50,22 @@
                         <td><?= $colaboradores["nome"]; ?></td>
                         <td><?= $colaboradores["email"]; ?></td>
                         <td><?= $colaboradores["telefone"]; ?></td>
+                        <td>
+                            <a href="./back-end/apagar-colaboradores.php?id=<?=$colaboradores['id'] ?>" 
+                            class="btn-solid theme-danger">
+                                Apagar
+                            </a>
+                        </td>
                     </tr>
                     <?php
                         }
                     ?>
+
+                    <a href="index.php" class="btn-solid theme-success w-100">Cadastrar novo colaborador</a>
                 </table>
                 
             </div>
 
-
-            <a href="index.php" class="btn btn-solid theme-info">Retornar a página de Cadastro</a>
         </main>
 
 

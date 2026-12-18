@@ -1,6 +1,6 @@
 <?php
     //inclui o arquivo de conexão
-    include "conexao.php";
+    include "../conexao/conexao.php";
 
     //Recebe os dados do formulário
     $nome = $_POST["nome"];
@@ -15,6 +15,6 @@
     $conexao->query($sql);
 
     //Redireciona para a tela de cadastro
-    header("Location: listar-colaboradores.php");
+    header("Location: ../listar-colaboradores.php");
     exit;
 ?>

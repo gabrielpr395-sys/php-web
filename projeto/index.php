@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -9,22 +8,26 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
 
-    <body class="bg-inverse">
+    <body class="bg-light">
 
-        <header>
-            
-        </header>
+        
 
         <main class="container">
-            
+
+            <?php
+                //inclui o arquivo de navegacão
+                include "nav/nav.php";
+            ?>
 
             <div class="col-md-6">
+                
                 <div class="card shadow mt-5">
+                    
                     <div class="card-header bg-primary text-white ">
                         <h4> Cadastro de Colaboradores</h4>
                     </div>
                     <div class="card-body">
-                        <form action="cadastro-salvar.php" method="post">
+                        <form action="./back-end/cadastro-salvar.php" method="post">
                             <div class="mb-3">
                                 <label for="nome">Nome:</label>
                                 <input type="text" name="nome" id="nome" class="form-control" />
@@ -39,11 +42,14 @@
                                 <label for="telefone">Telefone:</label>
                                 <input type="text" name="telefone" id="telefone" class="form-control" />
                             </div>
-                        </form>
+                        
 
-                        <button class="btn-solid theme-success w-100">
+                            <button class="btn-solid theme-success w-100">
                                 Cadastrar
                             </button>
+                        </form>    
+
+                        
                     </div>
                     
 
